@@ -1,0 +1,9 @@
+{"timestamp": "2026-12-06T17:55:37.242022+00:00", "event_type": "USER_REQUEST_RECEIVED", "details": "Input length: 62 chars"}
+{"timestamp": "2026-12-06T17:55:37.242915+00:00", "event_type": "PII_MASKING_TRIGGERED", "details": "Sensitive PII masked before AI processing"}
+{"timestamp": "2026-12-06T17:55:37.243314+00:00", "event_type": "GOVERNANCE_CONTROL_TRIGGERED", "details": "Control: PII Protection"}
+{"timestamp": "2026-12-06T17:55:37.243569+00:00", "event_type": "AI_RESPONSE_GENERATED", "details": "Response delivered to user"}
+{"timestamp": "2026-12-06T17:55:37.244210+00:00", "event_type": "USER_REQUEST_RECEIVED", "details": "Input length: 36 chars"}
+{"timestamp": "2026-12-06T17:55:37.244614+00:00", "event_type": "HUMAN_REVIEW_REQUESTED", "details": "Triggered sensitive keyword: 'loan'"}
+{"timestamp": "2026-12-06T17:55:37.245995+00:00", "event_type": "GOVERNANCE_CONTROL_TRIGGERED", "details": "Control: Human Oversight"}
+{"timestamp": "2026-12-06T17:55:37.246592+00:00", "event_type": "USER_REQUEST_RECEIVED", "details": "Input length: 29 chars"}
+{"timestamp": "2026-12-06T17:55:37.246972+00:00", "event_type": "AI_RESPONSE_GENERATED", "details": "Response delivered to user"}
